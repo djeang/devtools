@@ -19,4 +19,6 @@ jobs:
           echo "$HOME/.jeka/bin" >> "$GITHUB_PATH"
 
       - name: Build with JeKa
-        run: jeka project: pack
+        # Block scalar: 'project: pack' would be read as a YAML mapping
+        run: |
+          jeka project: pack
