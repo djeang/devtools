@@ -1,5 +1,5 @@
 [version]
-com.fasterxml.jackson:jackson-bom:2.23.0@pom
+com.fasterxml.jackson:jackson-bom:2.23.1@pom
 org.apache.logging.log4j:*:2.26.1
 
 [compile]
