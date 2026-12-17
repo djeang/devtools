@@ -40,7 +40,8 @@ jeka app: catalog name=djeang
 ```
 
 From a clone of this repository, run it with `jeka -p`, or create the package in `jeka-output/` with `jeka bundle: pack`.
-`-p` reuses the jar already in `jeka-output/`: after `jeka bundle: pack`, run `jeka -c -p` to rebuild it as a runnable jar.
+`-p` reuses the jar already in `jeka-output/`. The jar created by `jeka project: pack` or `jeka bundle: pack` holds no
+dependency: after them, run `jeka -c -p` to rebuild it as a runnable jar.
 
 ### How it works
 
