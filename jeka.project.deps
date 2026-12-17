@@ -10,7 +10,7 @@ com.google.inject:guice:7.0.0
 org.apache.commons:commons-lang3:3.22.0
 org.apache.logging.log4j:log4j-core
 org.apache.logging.log4j:log4j-api
-org.fxmisc.richtext:richtextfx:0.11.7
+org.fxmisc.richtext:richtextfx:0.11.8
 org.controlsfx:controlsfx:11.2.7
 com.auth0:java-jwt:4.6.2
 
